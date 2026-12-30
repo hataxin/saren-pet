@@ -1,0 +1,458 @@
+{
+  "newyear": {
+    "idle": {
+      "width": 248,
+      "factor": 1,
+      "offset": 330,
+      "top": 46,
+      "bottom": 346
+    },
+    "walk": {
+      "width": 248,
+      "factor": 1,
+      "offset": 330,
+      "top": 40,
+      "bottom": 346
+    },
+    "startle": {
+      "width": 384,
+      "factor": 1,
+      "offset": 321,
+      "top": 44,
+      "bottom": 360
+    },
+    "five": {
+      "width": 360,
+      "factor": 1,
+      "offset": 330,
+      "top": 36,
+      "bottom": 350
+    },
+    "shy": {
+      "width": 328,
+      "factor": 0.9347826086956522,
+      "offset": 330,
+      "top": -16,
+      "bottom": 352
+    },
+    "run": {
+      "width": 264,
+      "factor": 1,
+      "offset": 330,
+      "top": 30,
+      "bottom": 346
+    },
+    "charge": {
+      "width": 264,
+      "factor": 1,
+      "offset": 329,
+      "top": 44,
+      "bottom": 352
+    },
+    "dash": {
+      "width": 328,
+      "factor": 1,
+      "offset": 313,
+      "top": 68,
+      "bottom": 368
+    },
+    "result": {
+      "width": 240,
+      "factor": 1,
+      "offset": 330,
+      "top": 34,
+      "bottom": 346
+    },
+    "waiting": {
+      "width": 272,
+      "factor": 1,
+      "offset": 330,
+      "top": 46,
+      "bottom": 346
+    },
+    "success": {
+      "width": 288,
+      "factor": 0.9828571428571429,
+      "offset": 331,
+      "top": 0,
+      "bottom": 350
+    },
+    "error": {
+      "width": 264,
+      "factor": 1,
+      "offset": 323,
+      "top": 46,
+      "bottom": 358
+    },
+    "fan": {
+      "width": 312,
+      "factor": 1,
+      "offset": 327,
+      "top": 44,
+      "bottom": 354
+    },
+    "wish": {
+      "width": 288,
+      "factor": 0.9555555555555556,
+      "offset": 330,
+      "top": -8,
+      "bottom": 352
+    },
+    "drag": {
+      "width": 264,
+      "factor": 1,
+      "offset": 330,
+      "top": 48,
+      "bottom": 344
+    },
+    "turn": {
+      "width": 320,
+      "factor": 1,
+      "offset": 325,
+      "top": 46,
+      "bottom": 356
+    }
+  },
+  "summer": {
+    "idle": {
+      "width": 232,
+      "factor": 1,
+      "offset": 330,
+      "top": 42,
+      "bottom": 346
+    },
+    "walk": {
+      "width": 232,
+      "factor": 1,
+      "offset": 330,
+      "top": 36,
+      "bottom": 346
+    },
+    "startle": {
+      "width": 392,
+      "factor": 1,
+      "offset": 323,
+      "top": 38,
+      "bottom": 358
+    },
+    "five": {
+      "width": 312,
+      "factor": 1,
+      "offset": 330,
+      "top": 36,
+      "bottom": 350
+    },
+    "shy": {
+      "width": 352,
+      "factor": 0.9555555555555556,
+      "offset": 336,
+      "top": -14,
+      "bottom": 346
+    },
+    "run": {
+      "width": 264,
+      "factor": 1,
+      "offset": 330,
+      "top": 24,
+      "bottom": 346
+    },
+    "charge": {
+      "width": 264,
+      "factor": 1,
+      "offset": 330,
+      "top": 24,
+      "bottom": 346
+    },
+    "dash": {
+      "width": 312,
+      "factor": 1,
+      "offset": 330,
+      "top": 62,
+      "bottom": 348
+    },
+    "result": {
+      "width": 224,
+      "factor": 1,
+      "offset": 330,
+      "top": 30,
+      "bottom": 346
+    },
+    "waiting": {
+      "width": 232,
+      "factor": 1,
+      "offset": 330,
+      "top": 42,
+      "bottom": 346
+    },
+    "success": {
+      "width": 256,
+      "factor": 0.9885057471264368,
+      "offset": 335,
+      "top": -2,
+      "bottom": 346
+    },
+    "error": {
+      "width": 264,
+      "factor": 1,
+      "offset": 330,
+      "top": 42,
+      "bottom": 346
+    },
+    "fan": {
+      "width": 392,
+      "factor": 0.5308641975308642,
+      "offset": 272,
+      "top": -170,
+      "bottom": 478
+    },
+    "wish": {
+      "width": 424,
+      "factor": 0.9942196531791907,
+      "offset": 329,
+      "top": 6,
+      "bottom": 352
+    },
+    "drag": {
+      "width": 280,
+      "factor": 1,
+      "offset": 330,
+      "top": 46,
+      "bottom": 344
+    },
+    "turn": {
+      "width": 304,
+      "factor": 1,
+      "offset": 330,
+      "top": 40,
+      "bottom": 348
+    }
+  },
+  "xmas": {
+    "idle": {
+      "width": 224,
+      "factor": 1,
+      "offset": 330,
+      "top": 62,
+      "bottom": 346
+    },
+    "walk": {
+      "width": 224,
+      "factor": 1,
+      "offset": 330,
+      "top": 56,
+      "bottom": 346
+    },
+    "startle": {
+      "width": 344,
+      "factor": 1,
+      "offset": 325,
+      "top": 58,
+      "bottom": 356
+    },
+    "five": {
+      "width": 384,
+      "factor": 1,
+      "offset": 330,
+      "top": 50,
+      "bottom": 350
+    },
+    "shy": {
+      "width": 272,
+      "factor": 0.9885057471264368,
+      "offset": 335,
+      "top": -2,
+      "bottom": 346
+    },
+    "run": {
+      "width": 264,
+      "factor": 1,
+      "offset": 330,
+      "top": 46,
+      "bottom": 346
+    },
+    "charge": {
+      "width": 264,
+      "factor": 1,
+      "offset": 330,
+      "top": 46,
+      "bottom": 346
+    },
+    "dash": {
+      "width": 304,
+      "factor": 1,
+      "offset": 330,
+      "top": 82,
+      "bottom": 348
+    },
+    "result": {
+      "width": 256,
+      "factor": 1,
+      "offset": 330,
+      "top": 50,
+      "bottom": 346
+    },
+    "waiting": {
+      "width": 288,
+      "factor": 1,
+      "offset": 330,
+      "top": 62,
+      "bottom": 346
+    },
+    "success": {
+      "width": 312,
+      "factor": 1,
+      "offset": 330,
+      "top": 14,
+      "bottom": 346
+    },
+    "error": {
+      "width": 240,
+      "factor": 1,
+      "offset": 323,
+      "top": 62,
+      "bottom": 358
+    },
+    "fan": {
+      "width": 336,
+      "factor": 1,
+      "offset": 330,
+      "top": 56,
+      "bottom": 348
+    },
+    "wish": {
+      "width": 360,
+      "factor": 1,
+      "offset": 330,
+      "top": 20,
+      "bottom": 350
+    },
+    "drag": {
+      "width": 248,
+      "factor": 1,
+      "offset": 330,
+      "top": 58,
+      "bottom": 344
+    },
+    "turn": {
+      "width": 304,
+      "factor": 1,
+      "offset": 330,
+      "top": 60,
+      "bottom": 348
+    }
+  },
+  "flame": {
+    "idle": {
+      "width": 216,
+      "factor": 1,
+      "offset": 330,
+      "top": 54,
+      "bottom": 346
+    },
+    "walk": {
+      "width": 216,
+      "factor": 1,
+      "offset": 330,
+      "top": 48,
+      "bottom": 346
+    },
+    "startle": {
+      "width": 344,
+      "factor": 1,
+      "offset": 325,
+      "top": 46,
+      "bottom": 356
+    },
+    "five": {
+      "width": 344,
+      "factor": 1,
+      "offset": 330,
+      "top": 34,
+      "bottom": 350
+    },
+    "shy": {
+      "width": 272,
+      "factor": 0.91005291005291,
+      "offset": 331,
+      "top": -26,
+      "bottom": 352
+    },
+    "run": {
+      "width": 264,
+      "factor": 1,
+      "offset": 330,
+      "top": 46,
+      "bottom": 346
+    },
+    "charge": {
+      "width": 264,
+      "factor": 1,
+      "offset": 330,
+      "top": 46,
+      "bottom": 346
+    },
+    "dash": {
+      "width": 328,
+      "factor": 1,
+      "offset": 330,
+      "top": 82,
+      "bottom": 348
+    },
+    "result": {
+      "width": 256,
+      "factor": 1,
+      "offset": 330,
+      "top": 44,
+      "bottom": 346
+    },
+    "waiting": {
+      "width": 248,
+      "factor": 1,
+      "offset": 330,
+      "top": 54,
+      "bottom": 346
+    },
+    "success": {
+      "width": 256,
+      "factor": 0.9828571428571429,
+      "offset": 329,
+      "top": 2,
+      "bottom": 352
+    },
+    "error": {
+      "width": 240,
+      "factor": 1,
+      "offset": 307,
+      "top": 50,
+      "bottom": 374
+    },
+    "fan": {
+      "width": 344,
+      "factor": 0.9885057471264368,
+      "offset": 294,
+      "top": 40,
+      "bottom": 388
+    },
+    "wish": {
+      "width": 376,
+      "factor": 1,
+      "offset": 330,
+      "top": 14,
+      "bottom": 350
+    },
+    "drag": {
+      "width": 248,
+      "factor": 1,
+      "offset": 330,
+      "top": 44,
+      "bottom": 344
+    },
+    "turn": {
+      "width": 328,
+      "factor": 1,
+      "offset": 323,
+      "top": 46,
+      "bottom": 358
+    }
+  }
+}

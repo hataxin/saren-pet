@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'none'; object-src 'none'">
+<title>咲恋桌宠</title><link rel="stylesheet" href="room.css"></head>
+<body>
+<aside class="painting" data-skin="newyear">
+ <img id="scenePrev" class="scene-bg back" alt="" draggable="false">
+ <img id="sceneBg" class="scene-bg" src="scenes/newyear.png" alt="" draggable="false">
+ <div id="petals"></div>
+ <div class="crest"><span data-icon="flower"></span>咲恋桌宠 1.0</div>
+ <div class="title"><h1>咲恋</h1><b id="seal">新<br>年</b></div>
+ <div class="roman" id="roman">SAREN <i></i> NEW YEAR</div>
+ <div class="stage">
+  <div class="actor-wrap" id="actorWrap">
+   <video id="actorPrev" class="back" muted loop playsinline></video>
+   <video id="actor" muted loop playsinline></video>
+  </div>
+  <canvas id="stageFx"></canvas>
+ </div>
+ <div class="caption"><button id="prev" aria-label="上个动作" data-icon="left"></button><span id="caption">待命</span><button id="next" aria-label="下个动作" data-icon="right"></button></div>
+ <div id="format"></div>
+</aside>
+<main>
+ <header>
+  <nav aria-label="设置分类">
+   <button data-page="daily">日常设置</button>
+   <button data-page="gallery">动作图鉴</button>
+   <button data-page="memes">表情包</button>
+   <button data-page="agent">Agent 联动</button>
+  </nav>
+  <div class="system"><button data-op="min" data-icon="minus" title="最小化"></button><button data-op="close" data-icon="close" title="关闭设置，保留桌宠"></button></div>
+ </header>
+ <section id="daily">
+  <div class="head"><h2>装扮与显示</h2><button class="text" data-op="reset"><span data-icon="reset"></span>恢复默认</button></div>
+  <div id="skins" class="skins" aria-label="切换装扮"></div>
+  <div class="quality"><b>播放画质</b><div class="choices" aria-label="播放画质">
+   <button data-quality="auto" title="按尺寸和电源选择 540 或 720 行，保持 60 帧">自动</button>
+   <button data-quality="eco" title="360 行 · 30 帧">节能</button>
+   <button data-quality="balanced" title="540 行 · 60 帧">均衡</button>
+   <button data-quality="hd" title="720 行 · 60 帧">高清</button>
+  </div></div>
+  <div class="sliders">
+   <label><span data-icon="size"></span>角色大小<input type="range" id="size" min="224" max="656" step="8"><output id="sizeOut"></output></label>
+   <label><span data-icon="drop"></span>不透明度<input type="range" id="alpha" min="35" max="100" step="1"><output id="alphaOut"></output></label>
+  </div>
+  <div class="pair">
+   <button data-toggle="top"><span data-icon="pin"></span>窗口置顶<i></i></button>
+   <button data-toggle="pass" title="开启后，点击托盘里的咲恋可重新打开设置"><span data-icon="mouse"></span>鼠标穿透<i></i></button>
+  </div>
+  <div class="line"></div>
+  <h2>日常互动</h2>
+  <div class="pair">
+   <button data-toggle="roam"><span data-icon="walk"></span>自由散步<i></i></button>
+   <button data-toggle="random"><span data-icon="shuffle"></span>随机动作<i></i></button>
+   <button data-toggle="talk"><span data-icon="talk"></span>对话气泡<i></i></button>
+   <button data-toggle="toss"><span data-icon="toss"></span>拖拽抛掷<i></i></button>
+   <button data-toggle="memes" title="关闭后，日常和任务气泡只显示文字"><span data-icon="flower"></span>气泡表情包<i></i></button>
+   <button id="openMemes" class="quick">预览表情包<span data-icon="right"></span></button>
+  </div>
+  <div class="linkbox"><div class="agentMark" data-icon="spark"></div><div><b>AI Agent 联动</b><p id="brief">跟随任务进度切换动作</p></div><button id="manage" class="text">配置<span data-icon="right"></span></button><button data-toggle="agent" aria-label="AI Agent 联动"><i></i></button></div>
+ </section>
+ <section id="gallery" hidden>
+  <div class="head"><h2>动作图鉴 <small id="count"></small></h2><span class="sub">点选动作，桌上的咲恋也会跟着做</span></div>
+  <div id="groups" class="choices" aria-label="动作分类">
+   <button data-group="全部">全部</button><button data-group="日常">日常</button>
+   <button data-group="跑动">跑动</button><button data-group="工作">工作</button><button data-group="专属">专属</button>
+  </div>
+  <div id="grid"></div>
+ </section>
+ <section id="memes" hidden>
+  <div class="head"><h2>表情包 <small id="memeCount"></small></h2><span class="sub">点一张，让咲恋在桌面上说句话</span></div>
+  <div id="memeGrid" aria-label="表情包预览"></div>
+  <p id="memeHint" class="sub"></p>
+ </section>
+ <section id="agent" hidden>
+  <div class="head"><h2>AI Agent 联动</h2><button data-toggle="agent" aria-label="接收 Agent 状态"><i></i></button></div>
+  <p id="signal"></p>
+  <div id="clients"></div>
+  <div class="head samples"><h3>状态演示</h3><span class="sub">仅播放动作，不会启动任务</span></div>
+  <div id="test"></div>
+  <div class="copy"><span data-icon="terminal"></span><div>其他 Agent <small id="cmd">SarenLink.exe working</small></div><button data-op="copy" class="small">复制命令</button></div>
+  <p class="privacy">仅在本机传递来源和状态。关闭联动会停止监听，已接入的配置可单独移除。</p>
+ </section>
+ <footer><button data-op="home"><span data-icon="loc"></span>回到原位</button><button data-op="hide"><span data-icon="eye"></span><span id="hideLabel">暂时隐藏</span></button><button data-op="quit"><span data-icon="power"></span>退出桌宠</button></footer>
+ <div id="toast" role="status"></div>
+</main>
+<script src="../policy.js"></script>
+<script src="../dress-fx.js"></script>
+<script src="room.js"></script></body></html>

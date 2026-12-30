@@ -1,0 +1,12 @@
+build/node_modules/
+build/electron-*.zip
+pkg/
+release/
+dist/
+pure/qa/dev-*/
+pure/qa/profile-*/
+pure/qa/hook-check-*/
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db

@@ -1,0 +1,14 @@
+import fs from 'node:fs';
+import {loadImage,createCanvas} from '../../build/node_modules/@napi-rs/canvas/index.js';
+import pngToIco from '../../build/node_modules/png-to-ico/index.js';
+import {fileURLToPath} from 'node:url';
+const dir=fileURLToPath(new URL('../app/icons/',import.meta.url));
+fs.mkdirSync(dir,{recursive:true});
+const source=await loadImage(new URL('../app/portraits/newyear/idle.png',import.meta.url));
+const cv=createCanvas(256,256),c=cv.getContext('2d');
+c.beginPath();c.arc(128,128,125,0,Math.PI*2);
+c.fillStyle='#fff1d5';c.fill();c.clip();
+c.imageSmoothingQuality='high';c.drawImage(source,43,16,147,147,0,0,256,256);
+c.lineWidth=11;c.strokeStyle='#b73a47';c.stroke();
+fs.writeFileSync(dir+'saren.png',cv.toBuffer('image/png'));
+fs.writeFileSync(dir+'saren.ico',await pngToIco(dir+'saren.png'));

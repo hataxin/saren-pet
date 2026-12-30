@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@electron/asar": "^4.3.4",
+    "@napi-rs/canvas": "^1.2.1",
+    "png-to-ico": "^3.0.2",
+    "rcedit": "^5.0.2",
+    "pngjs": "7.0.0"
+  }
+}

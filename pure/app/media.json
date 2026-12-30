@@ -1,0 +1,1866 @@
+{
+  "newyear": {
+    "idle": {
+      "balanced": {
+        "name": "newyear/idle-balanced.webm",
+        "w": 372,
+        "h": 540,
+        "fps": 60,
+        "frames": 240,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "newyear/idle-eco.webm",
+        "w": 248,
+        "h": 360,
+        "fps": 30,
+        "frames": 120,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "newyear/idle-hd.webm",
+        "w": 496,
+        "h": 720,
+        "fps": 60,
+        "frames": 240,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "walk": {
+      "balanced": {
+        "name": "newyear/walk-balanced.webm",
+        "w": 372,
+        "h": 540,
+        "fps": 60,
+        "frames": 192,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "newyear/walk-eco.webm",
+        "w": 248,
+        "h": 360,
+        "fps": 30,
+        "frames": 96,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "newyear/walk-hd.webm",
+        "w": 496,
+        "h": 720,
+        "fps": 60,
+        "frames": 192,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "startle": {
+      "balanced": {
+        "name": "newyear/startle-balanced.webm",
+        "w": 576,
+        "h": 540,
+        "fps": 60,
+        "frames": 46,
+        "zoom": 1,
+        "top": 0.025
+      },
+      "eco": {
+        "name": "newyear/startle-eco.webm",
+        "w": 384,
+        "h": 360,
+        "fps": 30,
+        "frames": 23,
+        "zoom": 1,
+        "top": 0.025
+      },
+      "hd": {
+        "name": "newyear/startle-hd.webm",
+        "w": 768,
+        "h": 720,
+        "fps": 60,
+        "frames": 46,
+        "zoom": 1,
+        "top": 0.025
+      }
+    },
+    "five": {
+      "balanced": {
+        "name": "newyear/five-balanced.webm",
+        "w": 540,
+        "h": 540,
+        "fps": 60,
+        "frames": 76,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "newyear/five-eco.webm",
+        "w": 360,
+        "h": 360,
+        "fps": 30,
+        "frames": 38,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "newyear/five-hd.webm",
+        "w": 720,
+        "h": 720,
+        "fps": 60,
+        "frames": 76,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "shy": {
+      "balanced": {
+        "name": "newyear/shy-balanced.webm",
+        "w": 492,
+        "h": 540,
+        "fps": 60,
+        "frames": 96,
+        "zoom": 1.069767441860465,
+        "top": -0.06395348837209301
+      },
+      "eco": {
+        "name": "newyear/shy-eco.webm",
+        "w": 328,
+        "h": 360,
+        "fps": 30,
+        "frames": 48,
+        "zoom": 1.069767441860465,
+        "top": -0.06395348837209301
+      },
+      "hd": {
+        "name": "newyear/shy-hd.webm",
+        "w": 656,
+        "h": 720,
+        "fps": 60,
+        "frames": 96,
+        "zoom": 1.069767441860465,
+        "top": -0.06395348837209301
+      }
+    },
+    "run": {
+      "balanced": {
+        "name": "newyear/run-balanced.webm",
+        "w": 396,
+        "h": 540,
+        "fps": 60,
+        "frames": 144,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "newyear/run-eco.webm",
+        "w": 264,
+        "h": 360,
+        "fps": 30,
+        "frames": 72,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "newyear/run-hd.webm",
+        "w": 528,
+        "h": 720,
+        "fps": 60,
+        "frames": 144,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "charge": {
+      "balanced": {
+        "name": "newyear/charge-balanced.webm",
+        "w": 396,
+        "h": 540,
+        "fps": 60,
+        "frames": 144,
+        "zoom": 1,
+        "top": 0.002777777777777778
+      },
+      "eco": {
+        "name": "newyear/charge-eco.webm",
+        "w": 264,
+        "h": 360,
+        "fps": 30,
+        "frames": 72,
+        "zoom": 1,
+        "top": 0.002777777777777778
+      },
+      "hd": {
+        "name": "newyear/charge-hd.webm",
+        "w": 528,
+        "h": 720,
+        "fps": 60,
+        "frames": 144,
+        "zoom": 1,
+        "top": 0.002777777777777778
+      }
+    },
+    "dash": {
+      "balanced": {
+        "name": "newyear/dash-balanced.webm",
+        "w": 492,
+        "h": 540,
+        "fps": 60,
+        "frames": 128,
+        "zoom": 1,
+        "top": 0.04722222222222222
+      },
+      "eco": {
+        "name": "newyear/dash-eco.webm",
+        "w": 328,
+        "h": 360,
+        "fps": 30,
+        "frames": 64,
+        "zoom": 1,
+        "top": 0.04722222222222222
+      },
+      "hd": {
+        "name": "newyear/dash-hd.webm",
+        "w": 656,
+        "h": 720,
+        "fps": 60,
+        "frames": 128,
+        "zoom": 1,
+        "top": 0.04722222222222222
+      }
+    },
+    "result": {
+      "balanced": {
+        "name": "newyear/result-balanced.webm",
+        "w": 360,
+        "h": 540,
+        "fps": 60,
+        "frames": 140,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "newyear/result-eco.webm",
+        "w": 240,
+        "h": 360,
+        "fps": 30,
+        "frames": 70,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "newyear/result-hd.webm",
+        "w": 480,
+        "h": 720,
+        "fps": 60,
+        "frames": 140,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "waiting": {
+      "balanced": {
+        "name": "newyear/waiting-balanced.webm",
+        "w": 408,
+        "h": 540,
+        "fps": 60,
+        "frames": 96,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "newyear/waiting-eco.webm",
+        "w": 272,
+        "h": 360,
+        "fps": 30,
+        "frames": 48,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "newyear/waiting-hd.webm",
+        "w": 544,
+        "h": 720,
+        "fps": 60,
+        "frames": 96,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "success": {
+      "balanced": {
+        "name": "newyear/success-balanced.webm",
+        "w": 432,
+        "h": 540,
+        "fps": 60,
+        "frames": 98,
+        "zoom": 1.0174418604651163,
+        "top": -0.01881459948320412
+      },
+      "eco": {
+        "name": "newyear/success-eco.webm",
+        "w": 288,
+        "h": 360,
+        "fps": 30,
+        "frames": 49,
+        "zoom": 1.0174418604651163,
+        "top": -0.01881459948320412
+      },
+      "hd": {
+        "name": "newyear/success-hd.webm",
+        "w": 576,
+        "h": 720,
+        "fps": 60,
+        "frames": 98,
+        "zoom": 1.0174418604651163,
+        "top": -0.01881459948320412
+      }
+    },
+    "error": {
+      "balanced": {
+        "name": "newyear/error-balanced.webm",
+        "w": 396,
+        "h": 540,
+        "fps": 60,
+        "frames": 84,
+        "zoom": 1,
+        "top": 0.019444444444444445
+      },
+      "eco": {
+        "name": "newyear/error-eco.webm",
+        "w": 264,
+        "h": 360,
+        "fps": 30,
+        "frames": 42,
+        "zoom": 1,
+        "top": 0.019444444444444445
+      },
+      "hd": {
+        "name": "newyear/error-hd.webm",
+        "w": 528,
+        "h": 720,
+        "fps": 60,
+        "frames": 84,
+        "zoom": 1,
+        "top": 0.019444444444444445
+      }
+    },
+    "fan": {
+      "balanced": {
+        "name": "newyear/fan-balanced.webm",
+        "w": 468,
+        "h": 540,
+        "fps": 60,
+        "frames": 170,
+        "zoom": 1,
+        "top": 0.008333333333333333
+      },
+      "eco": {
+        "name": "newyear/fan-eco.webm",
+        "w": 312,
+        "h": 360,
+        "fps": 30,
+        "frames": 85,
+        "zoom": 1,
+        "top": 0.008333333333333333
+      },
+      "hd": {
+        "name": "newyear/fan-hd.webm",
+        "w": 624,
+        "h": 720,
+        "fps": 60,
+        "frames": 170,
+        "zoom": 1,
+        "top": 0.008333333333333333
+      }
+    },
+    "wish": {
+      "balanced": {
+        "name": "newyear/wish-balanced.webm",
+        "w": 432,
+        "h": 540,
+        "fps": 60,
+        "frames": 182,
+        "zoom": 1.0465116279069766,
+        "top": -0.04263565891472862
+      },
+      "eco": {
+        "name": "newyear/wish-eco.webm",
+        "w": 288,
+        "h": 360,
+        "fps": 30,
+        "frames": 91,
+        "zoom": 1.0465116279069766,
+        "top": -0.04263565891472862
+      },
+      "hd": {
+        "name": "newyear/wish-hd.webm",
+        "w": 576,
+        "h": 720,
+        "fps": 60,
+        "frames": 182,
+        "zoom": 1.0465116279069766,
+        "top": -0.04263565891472862
+      }
+    },
+    "drag": {
+      "balanced": {
+        "name": "newyear/drag-balanced.webm",
+        "w": 396,
+        "h": 540,
+        "fps": 60,
+        "frames": 80,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "newyear/drag-eco.webm",
+        "w": 264,
+        "h": 360,
+        "fps": 30,
+        "frames": 40,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "newyear/drag-hd.webm",
+        "w": 528,
+        "h": 720,
+        "fps": 60,
+        "frames": 80,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "turn": {
+      "balanced": {
+        "name": "newyear/turn-balanced.webm",
+        "w": 480,
+        "h": 540,
+        "fps": 60,
+        "frames": 60,
+        "zoom": 1,
+        "top": 0.013888888888888888
+      },
+      "eco": {
+        "name": "newyear/turn-eco.webm",
+        "w": 320,
+        "h": 360,
+        "fps": 30,
+        "frames": 30,
+        "zoom": 1,
+        "top": 0.013888888888888888
+      },
+      "hd": {
+        "name": "newyear/turn-hd.webm",
+        "w": 640,
+        "h": 720,
+        "fps": 60,
+        "frames": 60,
+        "zoom": 1,
+        "top": 0.013888888888888888
+      }
+    }
+  },
+  "summer": {
+    "idle": {
+      "balanced": {
+        "name": "summer/idle-balanced.webm",
+        "w": 348,
+        "h": 540,
+        "fps": 60,
+        "frames": 240,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "summer/idle-eco.webm",
+        "w": 232,
+        "h": 360,
+        "fps": 30,
+        "frames": 120,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "summer/idle-hd.webm",
+        "w": 464,
+        "h": 720,
+        "fps": 60,
+        "frames": 240,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "walk": {
+      "balanced": {
+        "name": "summer/walk-balanced.webm",
+        "w": 348,
+        "h": 540,
+        "fps": 60,
+        "frames": 192,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "summer/walk-eco.webm",
+        "w": 232,
+        "h": 360,
+        "fps": 30,
+        "frames": 96,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "summer/walk-hd.webm",
+        "w": 464,
+        "h": 720,
+        "fps": 60,
+        "frames": 192,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "startle": {
+      "balanced": {
+        "name": "summer/startle-balanced.webm",
+        "w": 588,
+        "h": 540,
+        "fps": 60,
+        "frames": 30,
+        "zoom": 1,
+        "top": 0.019444444444444445
+      },
+      "eco": {
+        "name": "summer/startle-eco.webm",
+        "w": 392,
+        "h": 360,
+        "fps": 30,
+        "frames": 15,
+        "zoom": 1,
+        "top": 0.019444444444444445
+      },
+      "hd": {
+        "name": "summer/startle-hd.webm",
+        "w": 784,
+        "h": 720,
+        "fps": 60,
+        "frames": 30,
+        "zoom": 1,
+        "top": 0.019444444444444445
+      }
+    },
+    "five": {
+      "balanced": {
+        "name": "summer/five-balanced.webm",
+        "w": 468,
+        "h": 540,
+        "fps": 60,
+        "frames": 76,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "summer/five-eco.webm",
+        "w": 312,
+        "h": 360,
+        "fps": 30,
+        "frames": 38,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "summer/five-hd.webm",
+        "w": 624,
+        "h": 720,
+        "fps": 60,
+        "frames": 76,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "shy": {
+      "balanced": {
+        "name": "summer/shy-balanced.webm",
+        "w": 528,
+        "h": 540,
+        "fps": 60,
+        "frames": 96,
+        "zoom": 1.0465116279069766,
+        "top": -0.06007751937984488
+      },
+      "eco": {
+        "name": "summer/shy-eco.webm",
+        "w": 352,
+        "h": 360,
+        "fps": 30,
+        "frames": 48,
+        "zoom": 1.0465116279069766,
+        "top": -0.06007751937984488
+      },
+      "hd": {
+        "name": "summer/shy-hd.webm",
+        "w": 704,
+        "h": 720,
+        "fps": 60,
+        "frames": 96,
+        "zoom": 1.0465116279069766,
+        "top": -0.06007751937984488
+      }
+    },
+    "run": {
+      "balanced": {
+        "name": "summer/run-balanced.webm",
+        "w": 396,
+        "h": 540,
+        "fps": 60,
+        "frames": 144,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "summer/run-eco.webm",
+        "w": 264,
+        "h": 360,
+        "fps": 30,
+        "frames": 72,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "summer/run-hd.webm",
+        "w": 528,
+        "h": 720,
+        "fps": 60,
+        "frames": 144,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "charge": {
+      "balanced": {
+        "name": "summer/charge-balanced.webm",
+        "w": 396,
+        "h": 540,
+        "fps": 60,
+        "frames": 144,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "summer/charge-eco.webm",
+        "w": 264,
+        "h": 360,
+        "fps": 30,
+        "frames": 72,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "summer/charge-hd.webm",
+        "w": 528,
+        "h": 720,
+        "fps": 60,
+        "frames": 144,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "dash": {
+      "balanced": {
+        "name": "summer/dash-balanced.webm",
+        "w": 468,
+        "h": 540,
+        "fps": 60,
+        "frames": 128,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "summer/dash-eco.webm",
+        "w": 312,
+        "h": 360,
+        "fps": 30,
+        "frames": 64,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "summer/dash-hd.webm",
+        "w": 624,
+        "h": 720,
+        "fps": 60,
+        "frames": 128,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "result": {
+      "balanced": {
+        "name": "summer/result-balanced.webm",
+        "w": 336,
+        "h": 540,
+        "fps": 60,
+        "frames": 140,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "summer/result-eco.webm",
+        "w": 224,
+        "h": 360,
+        "fps": 30,
+        "frames": 70,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "summer/result-hd.webm",
+        "w": 448,
+        "h": 720,
+        "fps": 60,
+        "frames": 140,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "waiting": {
+      "balanced": {
+        "name": "summer/waiting-balanced.webm",
+        "w": 348,
+        "h": 540,
+        "fps": 60,
+        "frames": 96,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "summer/waiting-eco.webm",
+        "w": 232,
+        "h": 360,
+        "fps": 30,
+        "frames": 48,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "summer/waiting-hd.webm",
+        "w": 464,
+        "h": 720,
+        "fps": 60,
+        "frames": 96,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "success": {
+      "balanced": {
+        "name": "summer/success-balanced.webm",
+        "w": 384,
+        "h": 540,
+        "fps": 60,
+        "frames": 98,
+        "zoom": 1.0116279069767442,
+        "top": -0.02470930232558146
+      },
+      "eco": {
+        "name": "summer/success-eco.webm",
+        "w": 256,
+        "h": 360,
+        "fps": 30,
+        "frames": 49,
+        "zoom": 1.0116279069767442,
+        "top": -0.02470930232558146
+      },
+      "hd": {
+        "name": "summer/success-hd.webm",
+        "w": 512,
+        "h": 720,
+        "fps": 60,
+        "frames": 98,
+        "zoom": 1.0116279069767442,
+        "top": -0.02470930232558146
+      }
+    },
+    "error": {
+      "balanced": {
+        "name": "summer/error-balanced.webm",
+        "w": 396,
+        "h": 540,
+        "fps": 60,
+        "frames": 84,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "summer/error-eco.webm",
+        "w": 264,
+        "h": 360,
+        "fps": 30,
+        "frames": 42,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "summer/error-hd.webm",
+        "w": 528,
+        "h": 720,
+        "fps": 60,
+        "frames": 84,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "fan": {
+      "balanced": {
+        "name": "summer/fan-balanced.webm",
+        "w": 588,
+        "h": 540,
+        "fps": 60,
+        "frames": 182,
+        "zoom": 1.8837209302325582,
+        "top": -0.5065891472868218
+      },
+      "eco": {
+        "name": "summer/fan-eco.webm",
+        "w": 392,
+        "h": 360,
+        "fps": 30,
+        "frames": 91,
+        "zoom": 1.8837209302325582,
+        "top": -0.5065891472868218
+      },
+      "hd": {
+        "name": "summer/fan-hd.webm",
+        "w": 784,
+        "h": 720,
+        "fps": 60,
+        "frames": 182,
+        "zoom": 1.8837209302325582,
+        "top": -0.5065891472868218
+      }
+    },
+    "wish": {
+      "balanced": {
+        "name": "summer/wish-balanced.webm",
+        "w": 636,
+        "h": 540,
+        "fps": 60,
+        "frames": 182,
+        "zoom": 1.005813953488372,
+        "top": -0.002535529715762329
+      },
+      "eco": {
+        "name": "summer/wish-eco.webm",
+        "w": 424,
+        "h": 360,
+        "fps": 30,
+        "frames": 91,
+        "zoom": 1.005813953488372,
+        "top": -0.002535529715762329
+      },
+      "hd": {
+        "name": "summer/wish-hd.webm",
+        "w": 848,
+        "h": 720,
+        "fps": 60,
+        "frames": 182,
+        "zoom": 1.005813953488372,
+        "top": -0.002535529715762329
+      }
+    },
+    "drag": {
+      "balanced": {
+        "name": "summer/drag-balanced.webm",
+        "w": 420,
+        "h": 540,
+        "fps": 60,
+        "frames": 80,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "summer/drag-eco.webm",
+        "w": 280,
+        "h": 360,
+        "fps": 30,
+        "frames": 40,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "summer/drag-hd.webm",
+        "w": 560,
+        "h": 720,
+        "fps": 60,
+        "frames": 80,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "turn": {
+      "balanced": {
+        "name": "summer/turn-balanced.webm",
+        "w": 456,
+        "h": 540,
+        "fps": 60,
+        "frames": 60,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "summer/turn-eco.webm",
+        "w": 304,
+        "h": 360,
+        "fps": 30,
+        "frames": 30,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "summer/turn-hd.webm",
+        "w": 608,
+        "h": 720,
+        "fps": 60,
+        "frames": 60,
+        "zoom": 1,
+        "top": 0
+      }
+    }
+  },
+  "xmas": {
+    "idle": {
+      "balanced": {
+        "name": "xmas/idle-balanced.webm",
+        "w": 336,
+        "h": 540,
+        "fps": 60,
+        "frames": 240,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "xmas/idle-eco.webm",
+        "w": 224,
+        "h": 360,
+        "fps": 30,
+        "frames": 120,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "xmas/idle-hd.webm",
+        "w": 448,
+        "h": 720,
+        "fps": 60,
+        "frames": 240,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "walk": {
+      "balanced": {
+        "name": "xmas/walk-balanced.webm",
+        "w": 336,
+        "h": 540,
+        "fps": 60,
+        "frames": 192,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "xmas/walk-eco.webm",
+        "w": 224,
+        "h": 360,
+        "fps": 30,
+        "frames": 96,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "xmas/walk-hd.webm",
+        "w": 448,
+        "h": 720,
+        "fps": 60,
+        "frames": 192,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "startle": {
+      "balanced": {
+        "name": "xmas/startle-balanced.webm",
+        "w": 516,
+        "h": 540,
+        "fps": 60,
+        "frames": 30,
+        "zoom": 1,
+        "top": 0.013888888888888888
+      },
+      "eco": {
+        "name": "xmas/startle-eco.webm",
+        "w": 344,
+        "h": 360,
+        "fps": 30,
+        "frames": 15,
+        "zoom": 1,
+        "top": 0.013888888888888888
+      },
+      "hd": {
+        "name": "xmas/startle-hd.webm",
+        "w": 688,
+        "h": 720,
+        "fps": 60,
+        "frames": 30,
+        "zoom": 1,
+        "top": 0.013888888888888888
+      }
+    },
+    "five": {
+      "balanced": {
+        "name": "xmas/five-balanced.webm",
+        "w": 576,
+        "h": 540,
+        "fps": 60,
+        "frames": 76,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "xmas/five-eco.webm",
+        "w": 384,
+        "h": 360,
+        "fps": 30,
+        "frames": 38,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "xmas/five-hd.webm",
+        "w": 768,
+        "h": 720,
+        "fps": 60,
+        "frames": 76,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "shy": {
+      "balanced": {
+        "name": "xmas/shy-balanced.webm",
+        "w": 408,
+        "h": 540,
+        "fps": 60,
+        "frames": 96,
+        "zoom": 1.0116279069767442,
+        "top": -0.02470930232558146
+      },
+      "eco": {
+        "name": "xmas/shy-eco.webm",
+        "w": 272,
+        "h": 360,
+        "fps": 30,
+        "frames": 48,
+        "zoom": 1.0116279069767442,
+        "top": -0.02470930232558146
+      },
+      "hd": {
+        "name": "xmas/shy-hd.webm",
+        "w": 544,
+        "h": 720,
+        "fps": 60,
+        "frames": 96,
+        "zoom": 1.0116279069767442,
+        "top": -0.02470930232558146
+      }
+    },
+    "run": {
+      "balanced": {
+        "name": "xmas/run-balanced.webm",
+        "w": 396,
+        "h": 540,
+        "fps": 60,
+        "frames": 144,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "xmas/run-eco.webm",
+        "w": 264,
+        "h": 360,
+        "fps": 30,
+        "frames": 72,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "xmas/run-hd.webm",
+        "w": 528,
+        "h": 720,
+        "fps": 60,
+        "frames": 144,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "charge": {
+      "balanced": {
+        "name": "xmas/charge-balanced.webm",
+        "w": 396,
+        "h": 540,
+        "fps": 60,
+        "frames": 144,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "xmas/charge-eco.webm",
+        "w": 264,
+        "h": 360,
+        "fps": 30,
+        "frames": 72,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "xmas/charge-hd.webm",
+        "w": 528,
+        "h": 720,
+        "fps": 60,
+        "frames": 144,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "dash": {
+      "balanced": {
+        "name": "xmas/dash-balanced.webm",
+        "w": 456,
+        "h": 540,
+        "fps": 60,
+        "frames": 128,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "xmas/dash-eco.webm",
+        "w": 304,
+        "h": 360,
+        "fps": 30,
+        "frames": 64,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "xmas/dash-hd.webm",
+        "w": 608,
+        "h": 720,
+        "fps": 60,
+        "frames": 128,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "result": {
+      "balanced": {
+        "name": "xmas/result-balanced.webm",
+        "w": 384,
+        "h": 540,
+        "fps": 60,
+        "frames": 140,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "xmas/result-eco.webm",
+        "w": 256,
+        "h": 360,
+        "fps": 30,
+        "frames": 70,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "xmas/result-hd.webm",
+        "w": 512,
+        "h": 720,
+        "fps": 60,
+        "frames": 140,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "waiting": {
+      "balanced": {
+        "name": "xmas/waiting-balanced.webm",
+        "w": 432,
+        "h": 540,
+        "fps": 60,
+        "frames": 96,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "xmas/waiting-eco.webm",
+        "w": 288,
+        "h": 360,
+        "fps": 30,
+        "frames": 48,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "xmas/waiting-hd.webm",
+        "w": 576,
+        "h": 720,
+        "fps": 60,
+        "frames": 96,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "success": {
+      "balanced": {
+        "name": "xmas/success-balanced.webm",
+        "w": 468,
+        "h": 540,
+        "fps": 60,
+        "frames": 98,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "xmas/success-eco.webm",
+        "w": 312,
+        "h": 360,
+        "fps": 30,
+        "frames": 49,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "xmas/success-hd.webm",
+        "w": 624,
+        "h": 720,
+        "fps": 60,
+        "frames": 98,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "error": {
+      "balanced": {
+        "name": "xmas/error-balanced.webm",
+        "w": 360,
+        "h": 540,
+        "fps": 60,
+        "frames": 84,
+        "zoom": 1,
+        "top": 0.019444444444444445
+      },
+      "eco": {
+        "name": "xmas/error-eco.webm",
+        "w": 240,
+        "h": 360,
+        "fps": 30,
+        "frames": 42,
+        "zoom": 1,
+        "top": 0.019444444444444445
+      },
+      "hd": {
+        "name": "xmas/error-hd.webm",
+        "w": 480,
+        "h": 720,
+        "fps": 60,
+        "frames": 84,
+        "zoom": 1,
+        "top": 0.019444444444444445
+      }
+    },
+    "fan": {
+      "balanced": {
+        "name": "xmas/fan-balanced.webm",
+        "w": 504,
+        "h": 540,
+        "fps": 60,
+        "frames": 182,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "xmas/fan-eco.webm",
+        "w": 336,
+        "h": 360,
+        "fps": 30,
+        "frames": 91,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "xmas/fan-hd.webm",
+        "w": 672,
+        "h": 720,
+        "fps": 60,
+        "frames": 182,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "wish": {
+      "balanced": {
+        "name": "xmas/wish-balanced.webm",
+        "w": 540,
+        "h": 540,
+        "fps": 60,
+        "frames": 182,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "xmas/wish-eco.webm",
+        "w": 360,
+        "h": 360,
+        "fps": 30,
+        "frames": 91,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "xmas/wish-hd.webm",
+        "w": 720,
+        "h": 720,
+        "fps": 60,
+        "frames": 182,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "drag": {
+      "balanced": {
+        "name": "xmas/drag-balanced.webm",
+        "w": 372,
+        "h": 540,
+        "fps": 60,
+        "frames": 80,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "xmas/drag-eco.webm",
+        "w": 248,
+        "h": 360,
+        "fps": 30,
+        "frames": 40,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "xmas/drag-hd.webm",
+        "w": 496,
+        "h": 720,
+        "fps": 60,
+        "frames": 80,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "turn": {
+      "balanced": {
+        "name": "xmas/turn-balanced.webm",
+        "w": 456,
+        "h": 540,
+        "fps": 60,
+        "frames": 60,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "xmas/turn-eco.webm",
+        "w": 304,
+        "h": 360,
+        "fps": 30,
+        "frames": 30,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "xmas/turn-hd.webm",
+        "w": 608,
+        "h": 720,
+        "fps": 60,
+        "frames": 60,
+        "zoom": 1,
+        "top": 0
+      }
+    }
+  },
+  "flame": {
+    "idle": {
+      "balanced": {
+        "name": "flame/idle-balanced.webm",
+        "w": 324,
+        "h": 540,
+        "fps": 60,
+        "frames": 240,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "flame/idle-eco.webm",
+        "w": 216,
+        "h": 360,
+        "fps": 30,
+        "frames": 120,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "flame/idle-hd.webm",
+        "w": 432,
+        "h": 720,
+        "fps": 60,
+        "frames": 240,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "walk": {
+      "balanced": {
+        "name": "flame/walk-balanced.webm",
+        "w": 324,
+        "h": 540,
+        "fps": 60,
+        "frames": 192,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "flame/walk-eco.webm",
+        "w": 216,
+        "h": 360,
+        "fps": 30,
+        "frames": 96,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "flame/walk-hd.webm",
+        "w": 432,
+        "h": 720,
+        "fps": 60,
+        "frames": 192,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "startle": {
+      "balanced": {
+        "name": "flame/startle-balanced.webm",
+        "w": 516,
+        "h": 540,
+        "fps": 60,
+        "frames": 30,
+        "zoom": 1,
+        "top": 0.013888888888888888
+      },
+      "eco": {
+        "name": "flame/startle-eco.webm",
+        "w": 344,
+        "h": 360,
+        "fps": 30,
+        "frames": 15,
+        "zoom": 1,
+        "top": 0.013888888888888888
+      },
+      "hd": {
+        "name": "flame/startle-hd.webm",
+        "w": 688,
+        "h": 720,
+        "fps": 60,
+        "frames": 30,
+        "zoom": 1,
+        "top": 0.013888888888888888
+      }
+    },
+    "five": {
+      "balanced": {
+        "name": "flame/five-balanced.webm",
+        "w": 516,
+        "h": 540,
+        "fps": 60,
+        "frames": 76,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "flame/five-eco.webm",
+        "w": 344,
+        "h": 360,
+        "fps": 30,
+        "frames": 38,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "flame/five-hd.webm",
+        "w": 688,
+        "h": 720,
+        "fps": 60,
+        "frames": 76,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "shy": {
+      "balanced": {
+        "name": "flame/shy-balanced.webm",
+        "w": 408,
+        "h": 540,
+        "fps": 60,
+        "frames": 96,
+        "zoom": 1.0988372093023255,
+        "top": -0.09365310077519381
+      },
+      "eco": {
+        "name": "flame/shy-eco.webm",
+        "w": 272,
+        "h": 360,
+        "fps": 30,
+        "frames": 48,
+        "zoom": 1.0988372093023255,
+        "top": -0.09365310077519381
+      },
+      "hd": {
+        "name": "flame/shy-hd.webm",
+        "w": 544,
+        "h": 720,
+        "fps": 60,
+        "frames": 96,
+        "zoom": 1.0988372093023255,
+        "top": -0.09365310077519381
+      }
+    },
+    "run": {
+      "balanced": {
+        "name": "flame/run-balanced.webm",
+        "w": 396,
+        "h": 540,
+        "fps": 60,
+        "frames": 144,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "flame/run-eco.webm",
+        "w": 264,
+        "h": 360,
+        "fps": 30,
+        "frames": 72,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "flame/run-hd.webm",
+        "w": 528,
+        "h": 720,
+        "fps": 60,
+        "frames": 144,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "charge": {
+      "balanced": {
+        "name": "flame/charge-balanced.webm",
+        "w": 396,
+        "h": 540,
+        "fps": 60,
+        "frames": 144,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "flame/charge-eco.webm",
+        "w": 264,
+        "h": 360,
+        "fps": 30,
+        "frames": 72,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "flame/charge-hd.webm",
+        "w": 528,
+        "h": 720,
+        "fps": 60,
+        "frames": 144,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "dash": {
+      "balanced": {
+        "name": "flame/dash-balanced.webm",
+        "w": 492,
+        "h": 540,
+        "fps": 60,
+        "frames": 128,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "flame/dash-eco.webm",
+        "w": 328,
+        "h": 360,
+        "fps": 30,
+        "frames": 64,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "flame/dash-hd.webm",
+        "w": 656,
+        "h": 720,
+        "fps": 60,
+        "frames": 128,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "result": {
+      "balanced": {
+        "name": "flame/result-balanced.webm",
+        "w": 384,
+        "h": 540,
+        "fps": 60,
+        "frames": 140,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "flame/result-eco.webm",
+        "w": 256,
+        "h": 360,
+        "fps": 30,
+        "frames": 70,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "flame/result-hd.webm",
+        "w": 512,
+        "h": 720,
+        "fps": 60,
+        "frames": 140,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "waiting": {
+      "balanced": {
+        "name": "flame/waiting-balanced.webm",
+        "w": 372,
+        "h": 540,
+        "fps": 60,
+        "frames": 96,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "flame/waiting-eco.webm",
+        "w": 248,
+        "h": 360,
+        "fps": 30,
+        "frames": 48,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "flame/waiting-hd.webm",
+        "w": 496,
+        "h": 720,
+        "fps": 60,
+        "frames": 96,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "success": {
+      "balanced": {
+        "name": "flame/success-balanced.webm",
+        "w": 384,
+        "h": 540,
+        "fps": 60,
+        "frames": 98,
+        "zoom": 1.0174418604651163,
+        "top": -0.013162144702842384
+      },
+      "eco": {
+        "name": "flame/success-eco.webm",
+        "w": 256,
+        "h": 360,
+        "fps": 30,
+        "frames": 49,
+        "zoom": 1.0174418604651163,
+        "top": -0.013162144702842384
+      },
+      "hd": {
+        "name": "flame/success-hd.webm",
+        "w": 512,
+        "h": 720,
+        "fps": 60,
+        "frames": 98,
+        "zoom": 1.0174418604651163,
+        "top": -0.013162144702842384
+      }
+    },
+    "error": {
+      "balanced": {
+        "name": "flame/error-balanced.webm",
+        "w": 360,
+        "h": 540,
+        "fps": 60,
+        "frames": 84,
+        "zoom": 1,
+        "top": 0.06388888888888888
+      },
+      "eco": {
+        "name": "flame/error-eco.webm",
+        "w": 240,
+        "h": 360,
+        "fps": 30,
+        "frames": 42,
+        "zoom": 1,
+        "top": 0.06388888888888888
+      },
+      "hd": {
+        "name": "flame/error-hd.webm",
+        "w": 480,
+        "h": 720,
+        "fps": 60,
+        "frames": 84,
+        "zoom": 1,
+        "top": 0.06388888888888888
+      }
+    },
+    "fan": {
+      "balanced": {
+        "name": "flame/fan-balanced.webm",
+        "w": 516,
+        "h": 540,
+        "fps": 60,
+        "frames": 182,
+        "zoom": 1.0116279069767442,
+        "top": 0.0905038759689922
+      },
+      "eco": {
+        "name": "flame/fan-eco.webm",
+        "w": 344,
+        "h": 360,
+        "fps": 30,
+        "frames": 91,
+        "zoom": 1.0116279069767442,
+        "top": 0.0905038759689922
+      },
+      "hd": {
+        "name": "flame/fan-hd.webm",
+        "w": 688,
+        "h": 720,
+        "fps": 60,
+        "frames": 182,
+        "zoom": 1.0116279069767442,
+        "top": 0.0905038759689922
+      }
+    },
+    "wish": {
+      "balanced": {
+        "name": "flame/wish-balanced.webm",
+        "w": 564,
+        "h": 540,
+        "fps": 60,
+        "frames": 182,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "flame/wish-eco.webm",
+        "w": 376,
+        "h": 360,
+        "fps": 30,
+        "frames": 91,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "flame/wish-hd.webm",
+        "w": 752,
+        "h": 720,
+        "fps": 60,
+        "frames": 182,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "drag": {
+      "balanced": {
+        "name": "flame/drag-balanced.webm",
+        "w": 372,
+        "h": 540,
+        "fps": 60,
+        "frames": 80,
+        "zoom": 1,
+        "top": 0
+      },
+      "eco": {
+        "name": "flame/drag-eco.webm",
+        "w": 248,
+        "h": 360,
+        "fps": 30,
+        "frames": 40,
+        "zoom": 1,
+        "top": 0
+      },
+      "hd": {
+        "name": "flame/drag-hd.webm",
+        "w": 496,
+        "h": 720,
+        "fps": 60,
+        "frames": 80,
+        "zoom": 1,
+        "top": 0
+      }
+    },
+    "turn": {
+      "balanced": {
+        "name": "flame/turn-balanced.webm",
+        "w": 492,
+        "h": 540,
+        "fps": 60,
+        "frames": 60,
+        "zoom": 1,
+        "top": 0.019444444444444445
+      },
+      "eco": {
+        "name": "flame/turn-eco.webm",
+        "w": 328,
+        "h": 360,
+        "fps": 30,
+        "frames": 30,
+        "zoom": 1,
+        "top": 0.019444444444444445
+      },
+      "hd": {
+        "name": "flame/turn-hd.webm",
+        "w": 656,
+        "h": 720,
+        "fps": 60,
+        "frames": 60,
+        "zoom": 1,
+        "top": 0.019444444444444445
+      }
+    }
+  }
+}

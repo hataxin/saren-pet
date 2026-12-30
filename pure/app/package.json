@@ -1,0 +1,8 @@
+{
+  "name": "saren-pet",
+  "productName": "咲恋桌宠",
+  "version": "1.0",
+  "description": "咲恋桌宠 · 四装扮 AI 桌面伴侣",
+  "private": true,
+  "main": "main.js"
+}
